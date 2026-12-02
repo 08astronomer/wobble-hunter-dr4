@@ -1,0 +1,100 @@
+{
+  "title": "Wobble Hunter - predictions for Gaia DR4, written before its release",
+  "written_utc": "2026-11-28 19:06 UTC",
+  "dr4_release": "2026-12-02",
+  "method": "Hipparcos-Gaia proper-motion anomaly (Kervella+2022); acceleration assumes a steady pull = |PMa_2016| / 12.375 yr; DR4 forecast: 70 scans 2014.6-2020.1, 0.04 mas/scan",
+  "prediction": "Each star's DR4 epoch astrometry will favour a curved (accelerating) path over a straight one, with the acceleration pointing within ~30 deg of predicted_dr4_accel_direction_deg and a strength near predicted_dr4_accel_masyr2.",
+  "falsified_if": [
+    "DR4 curvature delta-chi2 < 25 for a star predicted > 100 (CD-40 2688, BD+79 590)",
+    "DR4 acceleration direction more than 60 deg from the prediction",
+    "a resolved or spectroscopic stellar companion that accounts for the pull"
+  ],
+  "caveat": "Mass not claimed: PMa alone cannot separate a brown dwarf from a faint red dwarf or a white dwarf.",
+  "stars": [
+    {
+      "star": "CD-40 2688",
+      "hip": 32544,
+      "gaia_dr3": "5575627866796676480",
+      "pma2016_ra_masyr": -0.486,
+      "pma2016_dec_masyr": -0.853,
+      "pma2016_err": [
+        0.041,
+        0.054
+      ],
+      "pull_speed_ms": 151.6,
+      "pull_direction_deg": 209.7,
+      "predicted_dr4_accel_direction_deg": 209.7,
+      "predicted_dr4_accel_masyr2": 0.0793,
+      "predicted_dr4_delta_chi2": 155,
+      "hgca_chi2": 357.4
+    },
+    {
+      "star": "BD+79 590",
+      "hip": 90376,
+      "gaia_dr3": "2294149672988951680",
+      "pma2016_ra_masyr": -0.763,
+      "pma2016_dec_masyr": 0.35,
+      "pma2016_err": [
+        0.026,
+        0.028
+      ],
+      "pull_speed_ms": 100.3,
+      "pull_direction_deg": 294.6,
+      "predicted_dr4_accel_direction_deg": 294.6,
+      "predicted_dr4_accel_masyr2": 0.0678,
+      "predicted_dr4_delta_chi2": 116,
+      "hgca_chi2": 546.1
+    },
+    {
+      "star": "mu Tel",
+      "hip": 95932,
+      "gaia_dr3": "6640466189231878400",
+      "pma2016_ra_masyr": -0.036,
+      "pma2016_dec_masyr": 0.614,
+      "pma2016_err": [
+        0.023,
+        0.022
+      ],
+      "pull_speed_ms": 105.2,
+      "pull_direction_deg": 356.6,
+      "predicted_dr4_accel_direction_deg": 356.6,
+      "predicted_dr4_accel_masyr2": 0.0497,
+      "predicted_dr4_delta_chi2": 61,
+      "hgca_chi2": 419.9
+    },
+    {
+      "star": "HD 204426",
+      "hip": 105557,
+      "gaia_dr3": "2277676686702880000",
+      "pma2016_ra_masyr": 0.412,
+      "pma2016_dec_masyr": 0.327,
+      "pma2016_err": [
+        0.025,
+        0.024
+      ],
+      "pull_speed_ms": 97.0,
+      "pull_direction_deg": 51.6,
+      "predicted_dr4_accel_direction_deg": 51.6,
+      "predicted_dr4_accel_masyr2": 0.0425,
+      "predicted_dr4_delta_chi2": 44,
+      "hgca_chi2": 205.7
+    },
+    {
+      "star": "HD 17207",
+      "hip": 12837,
+      "gaia_dr3": "5125873666245425920",
+      "pma2016_ra_masyr": -0.478,
+      "pma2016_dec_masyr": -0.159,
+      "pma2016_err": [
+        0.024,
+        0.027
+      ],
+      "pull_speed_ms": 92.7,
+      "pull_direction_deg": 251.6,
+      "predicted_dr4_accel_direction_deg": 251.6,
+      "predicted_dr4_accel_masyr2": 0.0407,
+      "predicted_dr4_delta_chi2": 40,
+      "hgca_chi2": 227.8
+    }
+  ]
+}

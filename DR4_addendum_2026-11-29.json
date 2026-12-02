@@ -1,0 +1,106 @@
+{
+ "title": "Wobble Hunter - ADDENDUM to the 28 Nov 2026 DR4 predictions, written before Gaia DR4's release",
+ "written_utc": "2026-11-29 09:55 UTC",
+ "dr4_release": "2026-12-02",
+ "refers_to": {
+  "file": "DR4_predictions_2026-11-28.json",
+  "sha256": "30ae9cbe1c65c22d97ca6831ff17dc836626a81ed41f8d0b2b8111885058bf8e"
+ },
+ "primary_test": "UNCHANGED. The 28 Nov file's prediction and falsification rules remain the primary test and will be reported first, whatever the outcome.",
+ "how_the_primary_rules_are_applied": [
+  "PASS: DR4 curvature delta-chi2 >= 25 and acceleration direction within 30 deg of predicted_dr4_accel_direction_deg.",
+  "FAIL: delta-chi2 < 25 for a star with predicted_dr4_delta_chi2 > 100 (CD-40 2688, BD+79 590).",
+  "FAIL: acceleration direction more than 60 deg from the prediction, applied when the curvature is detected (delta-chi2 >= 25), since a direction cannot be measured otherwise.",
+  "Otherwise INCONCLUSIVE. A resolved or spectroscopic stellar companion that accounts for the pull is also a FAIL (checked by hand).",
+  "Note: before 29 Nov, dr4_check.py used looser rules than the 28 Nov file (FAIL only below delta-chi2 9; PASS also allowed 'within 3 sigma'). It now follows the file literally."
+ ],
+ "why_this_addendum": "An outside review pointed out that the 28 Nov direction prediction (DR4 pull parallel to the 2016 pull) only holds for long orbits. For orbits shorter than ~35 yr the star's motion turns between 2016 and 2017-2020, so a real companion can pull in a different direction. Our own model confirms it: of all companion orbits that fit the 1991-2016 data, only 33-63% predict a DR4 pull within 30 deg of the 28 Nov direction (table below).",
+ "secondary_test": {
+  "question": "Is the measured DR4 acceleration vector (direction AND size) a typical outcome of the companion orbits that fit the Hipparcos-Gaia data?",
+  "predictions_file": "DR4_predictive_2026-11-29.npz",
+  "predictions_sha256": "5708eafe63268c343fafeddac302d19134a04e3353d3c7d525a92090549b3241",
+  "made_by": "dr4_predictive.py (companion_mass.py full engine, log-uniform priors, fixed seeds); 4000 equal-weight predicted DR4 accelerations (RA*, Dec; mas/yr^2) per star over 2014.6-2020.1",
+  "statistic": "p = share of simulated DR4 measurements (predicted acceleration + DR4 measurement noise) whose predictive density is lower than that of the measured acceleration; density = mixture of Gaussians on the saved samples with covariance (DR4 acceleration covariance + (0.01 mas/yr^2)^2 I)",
+  "thresholds": "p >= 0.05 CONSISTENT; 0.01 <= p < 0.05 TENSION; p < 0.01 INCONSISTENT",
+  "applies_only_if": "DR4 curvature delta-chi2 >= 25 (otherwise not evaluated; the primary verdict stands)"
+ },
+ "interpretation_plan": [
+  "Primary PASS + secondary CONSISTENT: report 'DR4 confirms the predicted acceleration'; favours an orbit longer than ~35 yr.",
+  "Primary FAIL (direction) + secondary CONSISTENT: report the primary result as a FAIL of the 28 Nov prediction. Separately report that DR4 detects an acceleration consistent with a companion on a shorter orbit (P < ~35 yr). Not to be described as a pass.",
+  "Primary FAIL (curve too weak): report as a FAIL. Note that the delta-chi2 forecast assumed 0.04 mas per measurement; if DR4's actual per-measurement errors are larger, the expected delta-chi2 shrinks as (0.04/error)^2. The threshold of 25 is not changed.",
+  "Secondary INCONSISTENT (with a detected curve): the 1991-2016 companion model does not explain DR4; look for a different cause (e.g. a second companion, a stellar companion on a short orbit, or a DR4 systematic), checked against control stars.",
+  "In all cases the mass and separation are then re-estimated with companion_mass.py --dr4 and reported with both priors."
+ ],
+ "predicted_spread_of_DR4_pulls": [
+  {
+   "star": "CD-40 2688",
+   "hip": 32544,
+   "effective_samples": 21510,
+   "share_within_30deg": 0.442,
+   "share_30_60deg": 0.136,
+   "share_beyond_60deg": 0.422,
+   "accel_masyr2_median": 0.0999,
+   "accel_masyr2_68": [
+    0.0643,
+    0.4852
+   ],
+   "share_period_under_35yr": 0.329
+  },
+  {
+   "star": "BD+79 590",
+   "hip": 90376,
+   "effective_samples": 19865,
+   "share_within_30deg": 0.417,
+   "share_30_60deg": 0.113,
+   "share_beyond_60deg": 0.47,
+   "accel_masyr2_median": 0.0972,
+   "accel_masyr2_68": [
+    0.0614,
+    0.4545
+   ],
+   "share_period_under_35yr": 0.382
+  },
+  {
+   "star": "mu Tel",
+   "hip": 95932,
+   "effective_samples": 21055,
+   "share_within_30deg": 0.578,
+   "share_30_60deg": 0.119,
+   "share_beyond_60deg": 0.303,
+   "accel_masyr2_median": 0.0553,
+   "accel_masyr2_68": [
+    0.0418,
+    0.2166
+   ],
+   "share_period_under_35yr": 0.223
+  },
+  {
+   "star": "HD 204426",
+   "hip": 105557,
+   "effective_samples": 26877,
+   "share_within_30deg": 0.627,
+   "share_30_60deg": 0.095,
+   "share_beyond_60deg": 0.278,
+   "accel_masyr2_median": 0.0473,
+   "accel_masyr2_68": [
+    0.0363,
+    0.1689
+   ],
+   "share_period_under_35yr": 0.227
+  },
+  {
+   "star": "HD 17207",
+   "hip": 12837,
+   "effective_samples": 24400,
+   "share_within_30deg": 0.333,
+   "share_30_60deg": 0.129,
+   "share_beyond_60deg": 0.539,
+   "accel_masyr2_median": 0.0681,
+   "accel_masyr2_68": [
+    0.0368,
+    0.2937
+   ],
+   "share_period_under_35yr": 0.433
+  }
+ ]
+}
