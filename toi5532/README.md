@@ -2,7 +2,7 @@
 
 Files behind the candidate note *"A Gaia DR4 acceleration-and-jerk candidate companion to the TESS planet host TOI-5532"*
 (Landon Hutchinson, December 2026): [`note/TOI-5532_Candidate_Note.pdf`](note/TOI-5532_Candidate_Note.pdf).
-Zenodo DOI: *[add after publishing]*
+Zenodo DOI: https://doi.org/10.5281/zenodo.24810722
 
 This folder is separate from the pre-registered five-star DR4 test elsewhere in this repository; nothing in that
 project was changed.
