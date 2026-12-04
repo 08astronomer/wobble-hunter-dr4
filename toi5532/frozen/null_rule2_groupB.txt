@@ -1,0 +1,17 @@
+Second ordinary-star rule - written 2026-12-03 BEFORE group B (150 general stars) is scanned.
+
+Why: in group A (TOI-5532 look-alikes) every strong signal came from a star with high or missing RUWE
+and a messy fit, while TOI-5532 has RUWE 1.35 and a clean 9-parameter fit. That pattern was noticed
+AFTER looking at group A, so it is tested here, fresh, on group B.
+
+Rule (group B only, NSS-style cleaning, from null_sample\null_results.csv after the full scan):
+  "TOI-5532-like clean signal" = ruwe < 1.6
+                                 AND nss_dchi2_9v5_scaled >= 100
+                                 AND 9-parameter reduced chi2 <= 2.0
+Reading:
+  0 of ~150      -> clean, strong signals like TOI-5532's are rare in ordinary stars (supports the candidate)
+  1 or more      -> such signals occur in ordinary stars; TOI-5532 is less special than group A suggested
+
+Group A, for the record (148 stars fitted): frozen rule 1 (>=200 and jerk >=100) matched 1 star
+(6786652170018479744: dchi2 12,153, RUWE missing, 9p reduced chi2 54 - a messy signal, unlike TOI-5532).
+Post hoc: of 112 look-alikes with ruwe < 1.6, none reached dchi2 >= 30.

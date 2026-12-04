@@ -1,0 +1,31 @@
+TOI-5532 Keplerian fit, eccentricity free  (42 transits, dark-companion assumption, M* = 0.64)
+straight line: chi2 = 409.0 (37 dof)    best orbit: chi2 = 46.0 (30 dof)  -> improvement 236.9 (scaled), error scale 1.24
+best orbit: P = 25.6 yr, e = 0.40, i = 90.3 deg, Mc = 22.2 MJup, a = 7.56 AU, K = 308 m/s
+
+Best fit at each period (eccentricity and phase free):
+   P(yr)   dchi2    e     incl   Mc(MJup)  a(AU)   K(m/s)
+     3.0   122.7  0.90    87.8      12.2   1.79      736
+     4.0    46.6  0.20    90.0       4.6   2.17      113
+     5.1     1.8  0.40    91.0       6.0   2.55      145
+     5.9     0.5  0.20    90.5       6.7   2.83      143
+     7.9     0.1  0.10    90.3       8.6   3.45      165
+    10.1     0.1  0.10    90.4      11.7   4.05      206
+    12.2     0.0  0.15    90.3      14.1   4.59      233
+    15.0     0.0  0.25    90.3      15.3   5.29      241
+    20.1     0.0  0.30    90.3      21.4   6.44      309
+    24.9     0.0  0.40    90.3      21.2   7.42      297
+    30.0     0.0  0.45    90.2      23.5   8.41      317
+    40.1     0.1  0.50    90.4      31.0  10.25      389
+    59.7     0.1  0.60    90.3      35.1  13.40      416
+    80.0     0.0  0.65    90.3      41.6  16.32      467
+
+Allowed region (scaled dchi2 <= 6.18, ~95%):  117377 grid solutions
+   period (yr)                    4.68 -    80.00   (best 25.56)
+   eccentricity                   0.00 -     0.90   (best 0.40)
+   inclination (deg)             88.75 -    92.37   (best 90.27)
+   companion mass (MJup)          5.34 - 174335135.82   (best 22.17)
+   separation (AU)                2.42 -  1021.24   (best 7.56)
+   RV semi-amplitude (m/s)      120.48 - 872292.50   (best 307.67)
+   share of allowed solutions within 10 deg of edge-on: 100%
+   share of allowed solutions with Mc > 80 MJup (a star): 69%
+   share with Mc < 13 MJup (planet-mass): 11%

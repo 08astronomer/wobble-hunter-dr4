@@ -1,0 +1,14 @@
+20 orders, 2432 mask lines
+2024-02-01 minus 2023-12-26:     49 +/-  34 m/s   (per-order scatter 153)
+2024-02-05 minus 2023-12-26:     -6 +/-  22 m/s   (per-order scatter 99)
+2024-02-05 minus 2024-02-01:    -46 +/-  27 m/s   (per-order scatter 123)
+per order (m/s, night2-1, night3-1): 4822:-207/-216 4891:+89/+151 4962:+335/+167 5035:+137/+58 5110:+101/+143 5187:-30/-188 5267:+203/+25 5350:+59/+45 5435:-135/-130 5522:+38/+304 5613:+66/-58 5707:+3/-13 5803:+20/-76 5904:+233/+23 6007:+152/-53 6115:-54/-64 6226:-61/+0 6341:-285/-362 6461:+254/+156 6585:-330/-67
+telluric A-band (48 lines), topocentric, relative to night 1: 108, 158 m/s  (should be ~0)
+
+Summary (2026-12-03):
+- The three TRES reconnaissance spectra (Dec 2023 - Feb 2024) agree with each other: changes of +49 +/- 34, -6 +/- 22
+  and -46 +/- 27 m/s, all consistent with zero. Internal precision per night ~25-35 m/s.
+- Telluric O2 check shows night-to-night zero-point offsets of ~100-160 m/s, so a conservative accuracy for comparing a
+  future TRES spectrum with these is ~100-150 m/s.
+- Expected: companion orbits predict ~17 m/s change over these 41 days (consistent), but a median ~400 m/s change
+  between Dec 2023 and Dec 2026 (73% of allowed orbits > 200 m/s, 59% > 300 m/s).

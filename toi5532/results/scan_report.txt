@@ -1,0 +1,35 @@
+Planet-host scan  (targets_2026-12-03.json, rules frozen at build time)
+fitted: 398 targets, 33 controls; 0 stars had no DR4 file
+
+SANITY CHECK - is the noise behaving? (targets; pure noise for 2 extra parameters)
+  delta-chi2 >=  9:   18 stars   noise alone would give ~4.42
+  delta-chi2 >= 15:    9 stars   noise alone would give ~0.22
+  delta-chi2 >= 30:    4 stars   noise alone would give ~0.00
+  (many more than expected at 9-15 = systematics or lots of real companions: be careful)
+
+POSITIVE CONTROLS: 10 of 16 hosts with a Gaia NSS acceleration show delta-chi2 >= 30
+  (should be most of them; if not, the fit is missing real signals)
+
+CANDIDATE  (1)
+  TOI-5532                   5900705244680192    91.0 pc  G 12.44  dchi2   132.0  pull 276+/-4    sig35 3.6478584
+
+CURVE BUT FAILS A CHECK  (3)
+  55 Cnc                   704967037090946688    12.6 pc  G  5.76  dchi2  1459.2  pull  32+/-2    sig35 4.443946
+      flags: scan-angle signal 4.4 > 3.7; very bright (G<6); known long-period planet: 55 Cnc d; known multiple-star system (sy_snum=2)
+  HD 213885               6407428994690988928    48.1 pc  G  7.83  dchi2    78.4  pull 318+/-4    sig35 7.751662
+      flags: scan-angle signal 7.8 > 3.7
+  HD 39091                4623036865373793408    18.3 pc  G  5.54  dchi2    78.0  pull 336+/-7    sig35 -
+      flags: no spurious-signal row; very bright (G<6); known long-period planet: HD 39091 b; Hipparcos-Gaia PMa already known (S/N 7.9)
+
+WEAK  (5)
+  TOI-1443                2289567870599358080    85.8 pc  G 10.48  dchi2    22.1  pull  35+/-13   sig35 9.04071
+      flags: scan-angle signal 9.0 > 3.7
+  HD 136352               5902750168276592256    14.7 pc  G  5.50  dchi2    20.6  pull 270+/-13   sig35 -
+      flags: no spurious-signal row; very bright (G<6)
+  TOI-4552                5948579462188230144    27.3 pc  G 13.24  dchi2    18.0  pull 305+/-9    sig35 1.9031987
+  K2-116                  2602406721431348096    49.4 pc  G 10.36  dchi2    17.3  pull  84+/-10   sig35 1.7742494
+  HD 77946                1011435012611767552    99.5 pc  G  8.87  dchi2    16.7  pull 349+/-15   sig35 4.6531224
+      flags: scan-angle signal 4.7 > 3.7
+
+A CANDIDATE is not a discovery: next checks are DR3/DR4 radial velocities, literature (SIMBAD),
+and whether the curve is consistent with the Hipparcos-Gaia proper-motion anomaly where one exists.

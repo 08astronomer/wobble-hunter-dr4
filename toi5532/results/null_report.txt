@@ -1,0 +1,32 @@
+Ordinary-star check  (297 stars fitted of 300 listed; list made 2026-12-03T16:41:17)
+TOI-5532 for comparison (NSS-style cleaning): 9p-vs-5p 248.7, jerk 120.5
+
+Group A: TOI-5532 look-alikes  (148 stars)
+   9p-vs-5p >=   9:  26  ( 17.6%)   noise alone (4 extra params) ~6.11%
+   9p-vs-5p >=  30:  10  (  6.8%)   noise alone (4 extra params) ~0.00%
+   9p-vs-5p >= 100:   7  (  4.7%)   noise alone (4 extra params) ~0.00%
+   9p-vs-5p >= 200:   5  (  3.4%)   noise alone (4 extra params) ~0.00%
+   jerk >= 100: 1
+   TOI-5532-like (>=200 AND jerk >=100): 1
+   frozen-scan cleaning gives the same picture? >=30: 9
+     top: 6786652170018479744  G 12.54  ecl_lat  -13.7  ruwe nan  9v5 12153.2  jerk 2740.2
+     top: 2813500485676192128  G 12.90  ecl_lat   16.4  ruwe 19.854307  9v5 5417.9  jerk 31.9
+     top: 6041105938319563136  G 12.05  ecl_lat   -8.8  ruwe 8.184088  9v5 1170.9  jerk 80.0
+     top: 4133511611262717312  G 13.46  ecl_lat    5.5  ruwe 2.7992966  9v5 501.0  jerk 11.3
+     top: 6242236924628889984  G 12.88  ecl_lat   -2.1  ruwe 5.6292825  9v5 277.3  jerk 63.9
+
+Group B: general, like the host scan  (149 stars)
+   9p-vs-5p >=   9:  35  ( 23.5%)   noise alone (4 extra params) ~6.11%
+   9p-vs-5p >=  30:  18  ( 12.1%)   noise alone (4 extra params) ~0.00%
+   9p-vs-5p >= 100:  10  (  6.7%)   noise alone (4 extra params) ~0.00%
+   9p-vs-5p >= 200:   7  (  4.7%)   noise alone (4 extra params) ~0.00%
+   jerk >= 100: 2
+   TOI-5532-like (>=200 AND jerk >=100): 2
+   frozen-scan cleaning gives the same picture? >=30: 18
+     top: 2099582088209411584  G 8.06  ecl_lat   60.5  ruwe 20.189192  9v5 19922.9  jerk 124.8
+     top: 137904459207414272  G 12.06  ecl_lat   16.9  ruwe 12.7759495  9v5 8554.0  jerk 756.5
+     top: 5477247552073288448  G 11.23  ecl_lat  -86.3  ruwe nan  9v5 2631.9  jerk 0.7
+     top: 6503108737058554880  G 10.23  ecl_lat  -39.6  ruwe 4.9516516  9v5 999.7  jerk 5.0
+     top: 1491766047413969920  G 8.88  ecl_lat   52.9  ruwe 3.8206725  9v5 613.6  jerk 2.4
+
+Reading (decided before the scan): 0 of 150 look-alikes toi_like -> such signals are rare (<2% at 95% confidence); several -> TOI-5532 is not unusual and the signal is probably instrumental
